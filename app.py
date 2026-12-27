@@ -48,4 +48,4 @@ if button:
     if result == 0:
         st.error(f'Hasil Prediksi :{result_map.get(result)}')
     else:
-        st:success(f'hasil Prediksi : {result_map.get(result)}')    
+        st.success(f'hasil Prediksi : {result_map.get(result)}')    
